@@ -4,8 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NOVITROXZ</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+
 body{
  background:radial-gradient(ellipse,#250000,#080000 45%,#000);
  min-height:100vh;
@@ -15,6 +17,7 @@ body{
  overflow:hidden;
  font-family:Impact,'Arial Black',sans-serif;
 }
+
 body:before{
  content:"";
  position:fixed;
@@ -25,19 +28,27 @@ body:before{
  transparent 4px);
  pointer-events:none;
 }
-main{text-align:center;position:relative;padding:20px}
+
+main{
+ text-align:center;
+ position:relative;
+ padding:20px;
+}
+
 .symbol{
  font-size:65px;
  color:#8b0000;
  text-shadow:0 0 20px red;
  margin-bottom:15px;
 }
+
 .horns{
  display:flex;
  justify-content:center;
  gap:100px;
  margin-bottom:-5px;
 }
+
 .horn{
  width:35px;
  height:65px;
@@ -46,7 +57,11 @@ main{text-align:center;position:relative;padding:20px}
  transform:rotate(-35deg);
  filter:drop-shadow(0 0 8px red);
 }
-.horn:last-child{transform:scaleX(-1) rotate(-35deg)}
+
+.horn:last-child{
+ transform:scaleX(-1) rotate(-35deg);
+}
+
 h1{
  font-size:clamp(45px,10vw,105px);
  letter-spacing:8px;
@@ -54,6 +69,7 @@ h1{
  text-shadow:0 0 10px red,0 0 35px #800000;
  animation:glitch 3s infinite;
 }
+
 p{
  margin-top:28px;
  font-size:clamp(15px,3vw,27px);
@@ -62,6 +78,7 @@ p{
  text-shadow:0 0 12px red;
  animation:blink 2s infinite;
 }
+
 .boton{
  display:inline-block;
  margin-top:45px;
@@ -75,22 +92,29 @@ p{
  box-shadow:0 0 15px #600000;
  transition:.3s;
 }
+
 .boton:hover{
  background:#850000;
  color:white;
  box-shadow:0 0 30px red;
 }
+
 .decor{
  position:absolute;
  color:#700000;
  font-size:35px;
  text-shadow:0 0 12px red;
 }
+
 .d1{top:-100px;left:-100px}
 .d2{top:-100px;right:-100px}
 .d3{bottom:-100px;left:-90px}
 .d4{bottom:-100px;right:-90px}
-@keyframes blink{50%{opacity:.3}}
+
+@keyframes blink{
+ 50%{opacity:.3}
+}
+
 @keyframes glitch{
  0%,90%,100%{transform:translate(0)}
  92%{transform:translate(-4px,2px)}
@@ -98,25 +122,32 @@ p{
 }
 </style>
 </head>
+
 <body>
+
 <main>
- <span class="decor d1">†</span>
- <span class="decor d2">†</span>
- <span class="decor d3">666</span>
- <span class="decor d4">†</span>
 
- <div class="symbol">⛧</div>
- <div class="horns">
-  <div class="horn"></div>
-  <div class="horn"></div>
- </div>
+<span class="decor d1">†</span>
+<span class="decor d2">†</span>
+<span class="decor d3">666</span>
+<span class="decor d4">†</span>
 
- <h1>NOVITROXZ</h1>
- <p>APROXIMADAMENTE PAYASOS</p>
+<div class="symbol">⛧</div>
 
- <a href="payasos.html" class="boton">
- ENTRAR A PAYASOS
- </a>
+<div class="horns">
+ <div class="horn"></div>
+ <div class="horn"></div>
+</div>
+
+<h1>NOVITROXZ</h1>
+
+<p>APROXIMADAMENTE PAYASOS</p>
+
+<a href="payasos.html" class="boton">
+ VER PAYASOS
+</a>
+
 </main>
+
 </body>
 </html>
